@@ -11,7 +11,7 @@ I build clear tools and human guardrails that hold up in daily work.
 
 ## Now
 
-- **Day job:** Four years in Amazon delivery operations across 50+ stations, building lightweight tools that cut partner review overhead and keep teams aligned.
+- **Day job:** Four years in Amazon delivery operations, building lightweight tools that cut partner review overhead and keep teams aligned.
 - **Daily AI practice:** Running a team of AI agents across research, drafting, and builds with written rules, automated checks, and a human approval gate so nothing ships on an agent's word alone.
 - **Independent builds:** [Home](https://zankkasz.com/case-study-home.html) (a read-only control center for projects and finance) and [Oktav](https://zankkasz.com/case-study-oktav.html) (an interactive grade-nine learning app across 6 subjects built for my son).
 
